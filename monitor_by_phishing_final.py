@@ -295,8 +295,8 @@ def main():
     # SMTP (Gmail) settings
     smtp_server = "smtp.gmail.com"
     smtp_port = 587
-    smtp_user = "ysms89110@gmail.com"         # <-- replace with your Gmail address
-    smtp_password = "elqv wmuw dmfs ojlg"         # <-- replace with your 16‐char App Password
+    smtp_user = ""         # <-- replace with your Gmail address
+    smtp_password = ""         # <-- replace with your 16‐char App Password
     from_addr = "MASHBIR DEALS"
     to_addrs = [smtp_user]                     # Sending yourself for testing
 
